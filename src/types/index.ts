@@ -13,6 +13,7 @@ export type CartItem = Guitar & {
 // export type CartItem = Pick<Guitar, 'id' | 'name' | 'price' > & {
 //     quantity: number
 // }
+
 // export type CartItem = Omit<Guitar, 'id' | 'name' | 'price' > & {
 //     quantity: number
 // }
