@@ -45,16 +45,16 @@ Browse guitars, view details, and manage your shopping cart with a **clean, fast
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js >= 20
+- Node.js >= 22
 - npm or yarn
 
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/dropeholguin/guitarla.git
+git clone https://github.com/dropeholguin/guitarla-ts.git
 
 # Navigate to the project folder
-cd guitarla
+cd guitarla-ts
 
 # Install dependencies
 npm install
