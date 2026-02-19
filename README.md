@@ -11,7 +11,7 @@
 A lightweight and modern guitar store web application built with **React + Vite**.  
 Browse guitars, view details, and manage your shopping cart with a **clean, fast, and responsive** interface.
 
-👉 **Live Demo:** [Guitar Store on Netlify](https://iridescent-cranachan-fe272d.netlify.app/)
+👉 **Live Demo:** [Guitar Store on Netlify](https://guitardrope.netlify.app/)
 
 ---
 
